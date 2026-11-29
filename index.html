@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Olivier Kur | Początkujący Web Developer</title>
+  <meta name="description" content="Portfolio Olivier Kur – początkującego web developera, który tworzy nowoczesne strony internetowe w HTML, CSS i JavaScript.">
+  <meta name="theme-color" content="#0a0c14">
+
+  <!-- Ikona karty przeglądarki (znak „OK” zapisany jako SVG) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='26' fill='%237c5cff'/%3E%3Ctext x='50' y='67' font-size='50' font-weight='700' text-anchor='middle' fill='white' font-family='Arial'%3EOK%3C/text%3E%3C/svg%3E">
+
+  <!-- Czcionki Google: Inter (tekst) i JetBrains Mono (kod) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Gdy JavaScript jest wyłączony, pokazujemy wszystkie elementy od razu -->
+  <noscript>
+    <style>.reveal { opacity: 1 !important; translate: none !important; }</style>
+  </noscript>
+</head>
+
+<body>
+
+  <!-- ==========================================================
+       SEKCJA 1 – NAWIGACJA
+       ========================================================== -->
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Główna nawigacja">
+
+      <!-- Logo -->
+      <a href="#home" class="logo" aria-label="Olivier Kur – przejdź na górę strony">OK<span>.</span></a>
+
+      <!-- Przycisk menu (widoczny tylko na telefonach) -->
+      <button class="nav__toggle" id="navToggle" type="button"
+              aria-label="Otwórz menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- Linki menu -->
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#home" class="nav__link is-active">Home</a></li>
+        <li><a href="#about" class="nav__link">O mnie</a></li>
+        <li><a href="#skills" class="nav__link">Umiejętności</a></li>
+        <li><a href="#projects" class="nav__link">Projekty</a></li>
+        <li><a href="#contact" class="nav__link">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ==========================================================
+         SEKCJA 2 – STRONA GŁÓWNA (HERO)
+         ========================================================== -->
+    <section class="hero" id="home">
+
+      <!-- Dekoracyjne, rozmyte kule światła w tle -->
+      <div class="hero__glow hero__glow--violet" aria-hidden="true"></div>
+      <div class="hero__glow hero__glow--blue" aria-hidden="true"></div>
+
+      <div class="container hero__inner">
+
+        <!-- Tekst -->
+        <div class="hero__content">
+          <p class="hero__badge reveal"><span class="status-dot"></span>Portfolio 2026</p>
+
+          <h1 class="hero__title reveal" style="--delay: .08s">
+            Cześć, jestem
+            <span class="gradient-text">Olivier Kur</span>
+          </h1>
+
+          <p class="hero__subtitle reveal" style="--delay: .16s">Początkujący Web Developer</p>
+
+          <p class="hero__text reveal" style="--delay: .24s">
+            Tworzę nowoczesne strony internetowe, łącząc estetyczny design z funkcjonalnością.
+          </p>
+
+          <div class="hero__buttons reveal" style="--delay: .32s">
+            <a href="#projects" class="btn btn--primary">
+              Zobacz moje projekty
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <a href="#contact" class="btn btn--outline">Skontaktuj się ze mną</a>
+          </div>
+        </div>
+
+        <!-- Element graficzny: okno z kodem -->
+        <div class="hero__visual reveal" style="--delay: .2s" aria-hidden="true">
+          <div class="hero__orb"></div>
+
+          <div class="code-window">
+            <div class="code-window__bar">
+              <span class="code-window__dot code-window__dot--red"></span>
+              <span class="code-window__dot code-window__dot--yellow"></span>
+              <span class="code-window__dot code-window__dot--green"></span>
+              <span class="code-window__title">olivier.js</span>
+            </div>
+<pre class="code-window__code"><code><span class="token-comment">// Hello, World!</span>
+<span class="token-keyword">const</span> <span class="token-var">olivier</span> = {
+  <span class="token-prop">role</span>: <span class="token-string">"Web Developer"</span>,
+  <span class="token-prop">stack</span>: [<span class="token-string">"HTML"</span>, <span class="token-string">"CSS"</span>, <span class="token-string">"JS"</span>],
+  <span class="token-prop">status</span>: <span class="token-string">"learning"</span>,
+  <span class="token-prop">goal</span>: <span class="token-string">"great websites"</span>
+};
+
+<span class="token-var">olivier</span>.<span class="token-fn">code</span>();<span class="cursor"></span></code></pre>
+          </div>
+
+          <!-- Pływające plakietki technologii -->
+          <span class="chip chip--html"><span class="chip__dot"></span>HTML5</span>
+          <span class="chip chip--css"><span class="chip__dot"></span>CSS3</span>
+          <span class="chip chip--js"><span class="chip__dot"></span>JavaScript</span>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ==========================================================
+         SEKCJA 3 – O MNIE
+         ========================================================== -->
+    <section class="section" id="about">
+      <div class="container">
+
+        <div class="section__head reveal">
+          <span class="section__label">// o mnie</span>
+          <h2 class="section__title">Kilka słów o mnie</h2>
+        </div>
+
+        <div class="about__grid">
+
+          <!-- Karta z profilem -->
+          <div class="about__card card reveal" data-spotlight>
+            <div class="about__avatar"><span>OK.</span></div>
+            <h3 class="about__name">Olivier Kur</h3>
+            <p class="about__role">Początkujący Web Developer</p>
+            <p class="about__status"><span class="status-dot"></span>Otwarty na współpracę</p>
+
+            <div class="about__divider"></div>
+
+            <p class="about__small-title">Aktualnie rozwijam</p>
+            <ul class="tags">
+              <li class="tag">HTML</li>
+              <li class="tag">CSS</li>
+              <li class="tag">JavaScript</li>
+            </ul>
+          </div>
+
+          <!-- Opis -->
+          <div class="about__text reveal" style="--delay: .15s">
+            <p class="about__lead">
+              Jestem osobą zainteresowaną programowaniem i tworzeniem stron internetowych.
+              Każdego dnia rozwijam swoje umiejętności w <strong>HTML</strong>,
+              <strong>CSS</strong> i <strong>JavaScript</strong>.
+            </p>
+            <p>
+              Uczę się pisać czysty, czytelny kod oraz projektować strony, które dobrze wyglądają
+              na każdym urządzeniu. Lubię łączyć estetyczny design z praktyczną funkcjonalnością
+              i systematycznie wzbogacać swoją wiedzę o kolejne rozwiązania.
+            </p>
+            <p>
+              Stawiam na regularną naukę, praktykę i tworzenie własnych projektów –
+              każdy kolejny to dla mnie krok w stronę zawodu web developera.
+            </p>
+
+            <ul class="about__highlights">
+              <li class="about__highlight">
+                <span class="about__highlight-icon">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                </span>
+                <strong>Czysty kod</strong>
+                <span>Prosty i czytelny</span>
+              </li>
+              <li class="about__highlight">
+                <span class="about__highlight-icon">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+                </span>
+                <strong>Estetyczny design</strong>
+                <span>Nowoczesny wygląd</span>
+              </li>
+              <li class="about__highlight">
+                <span class="about__highlight-icon">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                </span>
+                <strong>Ciągła nauka</strong>
+                <span>Każdego dnia</span>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==========================================================
+         SEKCJA 4 – UMIEJĘTNOŚCI
+         ========================================================== -->
+    <section class="section section--alt" id="skills">
+      <div class="container">
+
+        <div class="section__head reveal">
+          <span class="section__label">// umiejętności</span>
+          <h2 class="section__title">Technologie, które rozwijam</h2>
+          <p class="section__desc">Podstawy, na których buduję swoje strony internetowe.</p>
+        </div>
+
+        <div class="skills__grid">
+
+          <article class="skill-card card reveal" data-spotlight style="--delay: 0s">
+            <div class="skill-card__icon">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3 class="skill-card__title">HTML</h3>
+            <p class="skill-card__text">Tworzę semantyczną i czytelną strukturę stron oraz formularzy.</p>
+            <ul class="tags">
+              <li class="tag">Semantyka</li>
+              <li class="tag">Formularze</li>
+              <li class="tag">Dostępność</li>
+            </ul>
+          </article>
+
+          <article class="skill-card card reveal" data-spotlight style="--delay: .1s">
+            <div class="skill-card__icon">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+            </div>
+            <h3 class="skill-card__title">CSS</h3>
+            <p class="skill-card__text">Stylizuję strony, układam elementy i dodaję płynne animacje.</p>
+            <ul class="tags">
+              <li class="tag">Flexbox</li>
+              <li class="tag">Grid</li>
+              <li class="tag">Animacje</li>
+            </ul>
+          </article>
+
+          <article class="skill-card card reveal" data-spotlight style="--delay: .2s">
+            <div class="skill-card__icon">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <h3 class="skill-card__title">JavaScript</h3>
+            <p class="skill-card__text">Dodaję interaktywność: menu, formularze i proste funkcje na stronie.</p>
+            <ul class="tags">
+              <li class="tag">DOM</li>
+              <li class="tag">Zdarzenia</li>
+              <li class="tag">Interakcje</li>
+            </ul>
+          </article>
+
+          <article class="skill-card card reveal" data-spotlight style="--delay: .3s">
+            <div class="skill-card__icon">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <h3 class="skill-card__title">Responsive Web Design</h3>
+            <p class="skill-card__text">Dbam o to, by strona wyglądała dobrze na komputerze, tablecie i telefonie.</p>
+            <ul class="tags">
+              <li class="tag">Mobile first</li>
+              <li class="tag">Media queries</li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==========================================================
+         SEKCJA 5 – PROJEKTY
+         Uwaga: to przykładowe projekty DEMONSTRACYJNE.
+         Gdy będziesz mieć własne realizacje, podmień nazwy, opisy
+         i linki (href="#" → prawdziwy adres projektu).
+         ========================================================== -->
+    <section class="section" id="projects">
+      <div class="container">
+
+        <div class="section__head reveal">
+          <span class="section__label">// projekty</span>
+          <h2 class="section__title">Wybrane projekty</h2>
+          <p class="section__desc">Przykładowe karty projektów – poniżej znajdziesz układ, w którym pojawią się moje realizacje.</p>
+        </div>
+
+        <div class="projects__grid">
+
+          <!-- Projekt 1 -->
+          <article class="project-card card reveal" data-spotlight style="--delay: 0s">
+            <div class="project-card__preview project-card__preview--violet">
+              <span class="badge">Projekt demonstracyjny</span>
+              <div class="mock">
+                <div class="mock__bar"><i></i><i></i><i></i></div>
+                <div class="mock__body">
+                  <div class="mock__line mock__line--title"></div>
+                  <div class="mock__line"></div>
+                  <div class="mock__line mock__line--short"></div>
+                  <div class="mock__button"></div>
+                  <div class="mock__grid">
+                    <div class="mock__tile"></div>
+                    <div class="mock__tile"></div>
+                    <div class="mock__tile"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Landing Page</h3>
+              <p class="project-card__text">Nowoczesna, responsywna strona wizytówkowa z przejrzystym układem sekcji i subtelnymi animacjami.</p>
+              <ul class="tags">
+                <li class="tag">HTML</li>
+                <li class="tag">CSS</li>
+                <li class="tag">RWD</li>
+              </ul>
+              <a href="#" class="btn btn--outline btn--small" data-message="To projekt demonstracyjny – prawdziwe realizacje pojawią się wkrótce.">Zobacz projekt</a>
+            </div>
+          </article>
+
+          <!-- Projekt 2 -->
+          <article class="project-card card reveal" data-spotlight style="--delay: .1s">
+            <div class="project-card__preview project-card__preview--blue">
+              <span class="badge">Projekt demonstracyjny</span>
+              <div class="mock">
+                <div class="mock__bar"><i></i><i></i><i></i></div>
+                <div class="mock__body">
+                  <div class="mock__line mock__line--title"></div>
+                  <div class="mock__row"><span class="mock__check mock__check--done"></span><div class="mock__line"></div></div>
+                  <div class="mock__row"><span class="mock__check mock__check--done"></span><div class="mock__line mock__line--short"></div></div>
+                  <div class="mock__row"><span class="mock__check"></span><div class="mock__line"></div></div>
+                  <div class="mock__row"><span class="mock__check"></span><div class="mock__line mock__line--short"></div></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Lista zadań</h3>
+              <p class="project-card__text">Prosta aplikacja do zarządzania zadaniami: dodawanie, oznaczanie jako wykonane i usuwanie wpisów.</p>
+              <ul class="tags">
+                <li class="tag">HTML</li>
+                <li class="tag">CSS</li>
+                <li class="tag">JavaScript</li>
+              </ul>
+              <a href="#" class="btn btn--outline btn--small" data-message="To projekt demonstracyjny – prawdziwe realizacje pojawią się wkrótce.">Zobacz projekt</a>
+            </div>
+          </article>
+
+          <!-- Projekt 3 -->
+          <article class="project-card card reveal" data-spotlight style="--delay: .2s">
+            <div class="project-card__preview project-card__preview--purple">
+              <span class="badge">Projekt demonstracyjny</span>
+              <div class="mock">
+                <div class="mock__bar"><i></i><i></i><i></i></div>
+                <div class="mock__body">
+                  <div class="mock__line mock__line--title"></div>
+                  <div class="mock__grid">
+                    <div class="mock__tile"></div>
+                    <div class="mock__tile"></div>
+                    <div class="mock__tile"></div>
+                    <div class="mock__tile"></div>
+                    <div class="mock__tile"></div>
+                    <div class="mock__tile"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Strona z galerią</h3>
+              <p class="project-card__text">Estetyczna strona z siatką kart i galerią, dopasowująca się do ekranów o różnej wielkości.</p>
+              <ul class="tags">
+                <li class="tag">HTML</li>
+                <li class="tag">CSS Grid</li>
+                <li class="tag">RWD</li>
+              </ul>
+              <a href="#" class="btn btn--outline btn--small" data-message="To projekt demonstracyjny – prawdziwe realizacje pojawią się wkrótce.">Zobacz projekt</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ==========================================================
+         SEKCJA 6 – KONTAKT
+         ========================================================== -->
+    <section class="section section--alt" id="contact">
+      <div class="container contact__grid">
+
+        <!-- Dane kontaktowe -->
+        <div class="contact__info reveal">
+          <span class="section__label">// kontakt</span>
+          <h2 class="section__title">Porozmawiajmy o współpracy</h2>
+          <p class="contact__lead">
+            Masz pomysł na stronę, pytanie albo chcesz po prostu się przywitać?
+            Napisz do mnie – chętnie odpowiem.
+          </p>
+
+          <!-- ZMIEŃ: wpisz swój adres e-mail (w href oraz w tekście poniżej) -->
+          <a class="contact__email" href="mailto:twoj.email@example.com">
+            <span class="contact__email-icon">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </span>
+            <span class="contact__email-text">
+              <small>Napisz do mnie</small>
+              <strong id="contactEmail">twoj.email@example.com</strong>
+            </span>
+          </a>
+
+          <!-- ZMIEŃ: w href wstaw linki do swoich profili -->
+          <div class="socials">
+            <a href="#" class="social-btn" aria-label="GitHub">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              GitHub
+            </a>
+            <a href="#" class="social-btn" aria-label="LinkedIn">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              LinkedIn
+            </a>
+            <a href="#" class="social-btn" aria-label="Instagram">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              Instagram
+            </a>
+          </div>
+        </div>
+
+        <!-- Formularz kontaktowy -->
+        <form class="form-card reveal" id="contactForm" style="--delay: .15s" novalidate>
+
+          <div class="form__group">
+            <label for="name">Imię</label>
+            <input type="text" id="name" name="name" placeholder="Jak masz na imię?" autocomplete="name">
+            <small class="form__error"></small>
+          </div>
+
+          <div class="form__group">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="twoj@email.pl" autocomplete="email">
+            <small class="form__error"></small>
+          </div>
+
+          <div class="form__group">
+            <label for="message">Wiadomość</label>
+            <textarea id="message" name="message" rows="5" placeholder="Napisz, w czym mogę pomóc…"></textarea>
+            <small class="form__error"></small>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--full">
+            Wyślij wiadomość
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+
+          <p class="form__status" id="formStatus" aria-live="polite"></p>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ==========================================================
+       SEKCJA 7 – STOPKA
+       ========================================================== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__text">
+        <p class="footer__copy">© 2026 Olivier Kur</p>
+        <p class="footer__credit">Designed &amp; Developed by Olivier Kur</p>
+      </div>
+
+      <button type="button" class="back-to-top" id="backToTop" aria-label="Wróć na górę strony">
+        Wróć na górę
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+      </button>
+    </div>
+  </footer>
+
+  <!-- Małe powiadomienie (np. po kliknięciu w przykładowy projekt) -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
